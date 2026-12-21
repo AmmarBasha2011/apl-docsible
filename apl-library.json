@@ -1,0 +1,20 @@
+{
+  "name": "docsible",
+  "package": "docsible",
+  "version": "1.0.0",
+  "title": "مكتبة docsible للغة APL",
+  "description": "مكتبة docsible للغة APL. كلمات عربية للغة APL تلف حزمة docsible.",
+  "entry": "docsible_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "docsible"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "docsible"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-docsible"
+}
